@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KANZANZA - Voyage en RDC</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #000;
+      color: white;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), 
+                  url('https://images.unsplash.com/photo-1603048438936-d72897a5c6a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .slogan {
+      font-size: clamp(2rem, 8vw, 4.5rem);
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 2.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #FFFF00;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+    }
+
+    .nav-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+      width: 100%;
+      max-width: 300px;
+    }
+
+    .btn {
+      padding: 14px 24px;
+      background: #007A3D;
+      color: white;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    .btn:hover {
+      background: #FF0000;
+      transform: translateY(-2px);
+    }
+
+    .auth-btns {
+      display: flex;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .auth-btns a {
+      flex: 1;
+    }
+
+    @media (max-width: 600px) {
+      .slogan {
+        font-size: clamp(1.8rem, 10vw, 3.5rem);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="slogan">MOBEMBO YA SUKA,<br>NZELA EZA MOLAYI</div>
+    
+    <div class="nav-buttons">
+      <a href="destinations.html" class="btn">Destinations</a>
+      <a href="#" class="btn">Hôtels</a>
+      <a href="#" class="btn">Vols</a>
+      <a href="#" class="btn">Réservations</a>
+    </div>
+
+    <div class="auth-btns">
+      <a href="login.html" class="btn">Connexion</a>
+      <a href="login.html" class="btn">Inscription</a>
+    </div>
+  </div>
+</body>
+</html>

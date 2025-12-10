@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Destinations - KANZANZA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f8f9fa;
+      color: #333;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+      padding: 1rem;
+      background: #007A3D;
+      color: white;
+      border-radius: 15px;
+    }
+
+    header h1 {
+      font-size: clamp(1.8rem, 5vw, 2.5rem);
+    }
+
+    .destinations-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 1.8rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .destination-card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .destination-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card-img {
+      height: 160px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .card-content {
+      padding: 1.2rem;
+      text-align: center;
+    }
+
+    .card-content h3 {
+      color: #007A3D;
+      margin-bottom: 0.5rem;
+    }
+
+    .back-link {
+      display: block;
+      text-align: center;
+      margin-top: 2rem;
+      color: #007A3D;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Découvrez la République Démocratique du Congo</h1>
+  </header>
+
+  <div class="destinations-grid">
+    <!-- Nord Kivu -->
+    <div class="destination-card">
+      <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1593692903831-7f0e3f6643f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+      <div class="card-content">
+        <h3>Nord-Kivu</h3>
+      </div>
+    </div>
+
+    <!-- Rutshuru -->
+    <div class="destination-card">
+      <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+      <div class="card-content">
+        <h3>Rutshuru</h3>
+      </div>
+    </div>
+
+    <!-- Kisangani -->
+    <div class="destination-card">
+      <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1603048438936-d72897a5c6a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+      <div class="card-content">
+        <h3>Kisangani</h3>
+      </div>
+    </div>
+
+    <!-- Butembo -->
+    <div class="destination-card">
+      <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e5645f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+      <div class="card-content">
+        <h3>Butembo</h3>
+      </div>
+    </div>
+
+    <!-- Kishasa (assuming you meant Kinshasa?) -->
+    <div class="destination-card">
+      <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1571260898301-da03a9a73088?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+      <div class="card-content">
+        <h3>Kinshasa</h3>
+      </div>
+    </div>
+
+    <!-- Kasai -->
+    <div class="destination-card">
+      <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1535363326296-e3f2f2e1a608?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+      <div class="card-content">
+        <h3>Kasaï</h3>
+      </div>
+    </div>
+
+    <!-- Sud-Kivu -->
+    <div class="destination-card">
+      <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1543857778-c4a1a569e7bd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+      <div class="card-content">
+        <h3>Sud-Kivu</h3>
+      </div>
+    </div>
+
+    <!-- Lubumbashi -->
+    <div class="destination-card">
+      <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1501784349964-8e81875a983c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+      <div class="card-content">
+        <h3>Lubumbashi</h3>
+      </div>
+    </div>
+  </div>
+
+  <a href="index.html" class="back-link">← Retour à l'accueil</a>
+</body>
+</html>

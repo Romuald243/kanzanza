@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Connexion - KANZANZA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #007A3D, #004d26);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .login-container {
+      background: white;
+      padding: 2.5rem;
+      border-radius: 20px;
+      width: 100%;
+      max-width: 400px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .login-container h2 {
+      text-align: center;
+      color: #007A3D;
+      margin-bottom: 1.8rem;
+      font-weight: 700;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 12px;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      font-size: 1rem;
+      transition: border 0.3s;
+    }
+
+    .form-group input:focus {
+      border-color: #007A3D;
+      outline: none;
+    }
+
+    .forgot-password {
+      text-align: right;
+      margin-bottom: 1.2rem;
+    }
+
+    .forgot-password a {
+      color: #007A3D;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .forgot-password a:hover {
+      text-decoration: underline;
+    }
+
+    .btn-login {
+      width: 100%;
+      padding: 14px;
+      background: #007A3D;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn-login:hover {
+      background: #005a2a;
+    }
+
+    .signup-link {
+      text-align: center;
+      margin-top: 1.5rem;
+      color: #555;
+    }
+
+    .signup-link a {
+      color: #FF0000;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .back-home {
+      display: block;
+      text-align: center;
+      margin-top: 1.2rem;
+      color: #007A3D;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h2>Connexion à KANZANZA</h2>
+    <form>
+      <div class="form-group">
+        <label for="username">Nom d'utilisateur ou Email</label>
+        <input type="text" id="username" required>
+      </div>
+      <div class="form-group">
+        <label for="password">Mot de passe</label>
+        <input type="password" id="password" required>
+      </div>
+      <div class="forgot-password">
+        <a href="#">Mot de passe oublié ?</a>
+      </div>
+      <button type="submit" class="btn-login">Se connecter</button>
+    </form>
+    <div class="signup-link">
+      Pas encore de compte ? <a href="#">Créer un compte</a>
+    </div>
+    <a href="index.html" class="back-home">← Retour à l'accueil</a>
+  </div>
+
+  <script>
+    // Simple form prevention for demo (you'll handle submission later with backend)
+    document.querySelector('form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Formulaire envoyé ! (En vrai, cela ira vers votre backend.)');
+    });
+  </script>
+</body>
+</html>
